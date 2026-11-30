@@ -120,6 +120,66 @@
     "isDatePlaceholder": true
   },
   {
+    "id": "civil-service-ddl-beijing-public-recruitment-e70a0fc252",
+    "title": "北京市科学技术研究院2026年度急需紧缺人才引进公告",
+    "deadline": "2026-12-07T17:00:00+08:00",
+    "dateRange": "报名截止：2026年12月7日 17:00",
+    "location": "北京",
+    "isOnline": true,
+    "tags": [
+      "事业单位",
+      "招聘",
+      "报名"
+    ],
+    "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202611/t20261126_4958307.html",
+    "status": "upcoming",
+    "description": "北京公开招聘公告，已解析报名截止时间。",
+    "stage": "报名截止",
+    "source": "北京市人力资源和社会保障局公开招聘",
+    "type": "program",
+    "publishedAt": "2026-11-26"
+  },
+  {
+    "id": "civil-service-ddl-beijing-public-recruitment-d7c6895b99",
+    "title": "首都师范大学2026年人才引进公告（第五批）",
+    "deadline": "2026-12-04T23:59:00+08:00",
+    "dateRange": "报名截止：2026年12月4日 23:59",
+    "location": "北京",
+    "isOnline": true,
+    "tags": [
+      "事业单位",
+      "招聘",
+      "报名"
+    ],
+    "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202611/t20261125_4957554.html",
+    "status": "upcoming",
+    "description": "北京公开招聘公告，已解析报名截止时间。",
+    "stage": "报名截止",
+    "source": "北京市人力资源和社会保障局公开招聘",
+    "type": "program",
+    "publishedAt": "2026-11-25"
+  },
+  {
+    "id": "civil-service-ddl-beijing-public-recruitment-ff863cf33f",
+    "title": "2026年丰台区教委所属事业单位面向高层次社会人员公开招聘工作人员公告",
+    "deadline": "2026-12-02T23:59:00+08:00",
+    "dateRange": "报名截止：2026年12月2日 23:59",
+    "location": "北京",
+    "isOnline": true,
+    "tags": [
+      "事业单位",
+      "招聘",
+      "报名"
+    ],
+    "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202611/t20261124_4956233.html",
+    "status": "upcoming",
+    "description": "北京公开招聘公告，已解析报名截止时间。",
+    "stage": "报名截止",
+    "source": "北京市人力资源和社会保障局公开招聘",
+    "type": "program",
+    "publishedAt": "2026-11-24"
+  },
+  {
     "id": "civil-service-ddl-beijing-public-recruitment-f2c7a262b8",
     "title": "北京建筑大学2026年第三批公开招聘公告",
     "deadline": "2026-11-26T23:59:00+08:00",
@@ -132,7 +192,7 @@
       "报名"
     ],
     "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202611/t20261117_4949161.html",
-    "status": "upcoming",
+    "status": "ended",
     "description": "北京公开招聘公告，已解析报名截止时间。",
     "stage": "报名截止",
     "source": "北京市人力资源和社会保障局公开招聘",
@@ -153,7 +213,7 @@
       "医疗"
     ],
     "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202611/t20261113_4944882.html",
-    "status": "upcoming",
+    "status": "ended",
     "description": "北京公开招聘公告，已解析报名截止时间。",
     "stage": "报名截止",
     "source": "北京市人力资源和社会保障局公开招聘",
@@ -277,7 +337,7 @@
       "报名"
     ],
     "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202611/t20261102_4928052.html",
-    "status": "upcoming",
+    "status": "ended",
     "description": "北京公开招聘公告，已解析报名截止时间。",
     "stage": "报名截止",
     "source": "北京市人力资源和社会保障局公开招聘",
@@ -425,87 +485,5 @@
     "source": "北京市人力资源和社会保障局公开招聘",
     "type": "program",
     "publishedAt": "2026-10-20"
-  },
-  {
-    "id": "civil-service-ddl-beijing-public-recruitment-9c2023b5f6",
-    "title": "2026年海淀区教委所属事业单位面向高层次社会人员公开招聘工作人员公告",
-    "deadline": "2026-10-27T23:59:00+08:00",
-    "dateRange": "报名截止：2026年10月27日 23:59",
-    "location": "北京",
-    "isOnline": true,
-    "tags": [
-      "事业单位",
-      "招聘",
-      "报名"
-    ],
-    "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202610/t20261019_4908324.html",
-    "status": "ended",
-    "description": "北京公开招聘公告，已解析报名截止时间。",
-    "stage": "报名截止",
-    "source": "北京市人力资源和社会保障局公开招聘",
-    "type": "program",
-    "publishedAt": "2026-10-19"
-  },
-  {
-    "id": "civil-service-ddl-beijing-public-recruitment-c2481344a8",
-    "title": "首都医科大学附属北京康复医院2026年第三批公开招聘工作人员公告",
-    "deadline": "2026-10-23T23:59:00+08:00",
-    "dateRange": "报名截止：2026年10月23日 23:59",
-    "location": "北京",
-    "isOnline": true,
-    "tags": [
-      "事业单位",
-      "招聘",
-      "报名",
-      "医疗"
-    ],
-    "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202610/t20261014_4901622.html",
-    "status": "ended",
-    "description": "北京公开招聘公告，已解析报名截止时间。",
-    "stage": "报名截止",
-    "source": "北京市人力资源和社会保障局公开招聘",
-    "type": "program",
-    "publishedAt": "2026-10-14"
-  },
-  {
-    "id": "civil-service-ddl-beijing-public-recruitment-40d6a2c26e",
-    "title": "北京市疾病预防控制中心2026年度第二批社会人员公开招聘公告",
-    "deadline": "2026-10-25T23:59:00+08:00",
-    "dateRange": "报名截止：2026年10月25日 23:59",
-    "location": "北京",
-    "isOnline": true,
-    "tags": [
-      "事业单位",
-      "招聘",
-      "报名"
-    ],
-    "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202610/t20261009_4894451.html",
-    "status": "ended",
-    "description": "北京公开招聘公告，已解析报名截止时间。",
-    "stage": "报名截止",
-    "source": "北京市人力资源和社会保障局公开招聘",
-    "type": "program",
-    "publishedAt": "2026-10-09"
-  },
-  {
-    "id": "civil-service-ddl-beijing-public-recruitment-972f8b341e",
-    "title": "首都医科大学脑重大疾病研究中心（北京脑重大疾病研究院）2026年度公开招聘公告（第二批）",
-    "deadline": "2026-10-20T23:59:00+08:00",
-    "dateRange": "报名截止：2026年10月20日 23:59",
-    "location": "北京",
-    "isOnline": true,
-    "tags": [
-      "事业单位",
-      "招聘",
-      "报名",
-      "医疗"
-    ],
-    "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202610/t20261009_4894397.html",
-    "status": "ended",
-    "description": "北京公开招聘公告，已解析报名截止时间。",
-    "stage": "报名截止",
-    "source": "北京市人力资源和社会保障局公开招聘",
-    "type": "program",
-    "publishedAt": "2026-10-09"
   }
 ]
